@@ -28,8 +28,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/mariadb-corporation/mariadb-connector-odbc.git
-        commit: 84f6fd15c2d8f39d0b1725dc02da488019eae10f
-        tag: 3.2.8
+        commit: c0c0994a713943971969b9e625514ea77c846a5f
+        tag: 3.2.11
         x-checker-data:
           type: json
           url: https://api.github.com/repos/mariadb-corporation/mariadb-connector-odbc/releases/latest
